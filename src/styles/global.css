@@ -1,0 +1,180 @@
+@import "./variables.css";
+
+/* ── Google Fonts ── */
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;0,900;1,400;1,700&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&family=DM+Mono:wght@400;500&display=swap");
+
+/* ── Reset ── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+body {
+  font-family: var(--font-ui);
+  font-size: var(--t-base);
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--cream);
+  overflow-x: hidden;
+}
+body.no-scroll {
+  overflow: hidden;
+}
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+}
+ul,
+ol {
+  list-style: none;
+}
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+/* ── Sélection ── */
+::selection {
+  background: var(--flame);
+  color: var(--white);
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: var(--cream);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--flame);
+  border-radius: 2px;
+}
+
+/* ── Utilitaires ── */
+.container {
+  width: 100%;
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 0 var(--s8);
+}
+.container--narrow {
+  max-width: 860px;
+}
+.container--wide {
+  max-width: 1440px;
+}
+
+/* ── Texte courant ── */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--ink);
+}
+p {
+  line-height: 1.75;
+  color: var(--stone);
+}
+
+/* ── Bouton primaire UGM ── */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s3);
+  padding: 0.875rem 2rem;
+  background: var(--ink);
+  color: var(--white);
+  font-family: var(--font-ui);
+  font-size: var(--t-sm);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  border-radius: var(--r-full);
+  transition:
+    transform 0.3s var(--ease-out-expo),
+    box-shadow 0.3s ease,
+    background 0.25s ease;
+}
+.btn-primary:hover {
+  background: var(--flame);
+  color: var(--white);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-flame);
+}
+
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s3);
+  padding: 0.875rem 2rem;
+  border: 1.5px solid var(--line-strong);
+  color: var(--ink);
+  font-size: var(--t-sm);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  border-radius: var(--r-full);
+  transition: all 0.3s var(--ease-out-expo);
+}
+.btn-outline:hover {
+  border-color: var(--flame);
+  color: var(--flame);
+  transform: translateY(-2px);
+}
+
+/* ── Chip label ── */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s2);
+  padding: 0.25rem 0.875rem;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-full);
+  font-size: var(--t-xs);
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--stone);
+}
+.chip--flame {
+  border-color: var(--flame);
+  color: var(--flame);
+  background: var(--flame-glow);
+}
+
+/* ── Ligne décorative ── */
+.rule {
+  width: 40px;
+  height: 2px;
+  background: var(--flame);
+  border-radius: 2px;
+  display: inline-block;
+}

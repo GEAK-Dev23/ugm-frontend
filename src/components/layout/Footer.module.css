@@ -1,0 +1,230 @@
+/* ════════════════════════════════════════
+   FOOTER — Responsive + logo non écrasé
+════════════════════════════════════════ */
+
+.footer {
+  background-color: #03091f;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+/* ════ GRILLE PRINCIPALE ════ */
+.grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 2.5rem;
+  padding: 4rem 0 3rem;
+}
+
+/* ════ BRAND ════ */
+.brand {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+/* ── Correction logo : ne jamais écraser les proportions ── */
+.logoImg {
+  display: block;
+  height: 44px;
+  width: auto;
+  max-width: 220px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.brand img {
+  /* On fixe la hauteur max et on laisse la largeur s'adapter */
+  height: 44px;
+  width: auto; /* ← clé : ratio préservé */
+  max-width: 220px; /* ← évite débordement sur petits écrans */
+  object-fit: contain; /* ← si jamais une taille forcée arrive */
+  display: block;
+  flex-shrink: 0;
+}
+
+.tagline {
+  font-size: 0.875rem;
+  line-height: 1.75;
+  color: rgba(255, 255, 255, 0.55);
+  max-width: 280px;
+}
+
+.socials {
+  display: flex;
+  gap: 0.625rem;
+  flex-wrap: wrap;
+}
+
+.socialLink {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+}
+.socialLink:hover {
+  background: #f83700;
+  border-color: #f83700;
+  color: #fff;
+}
+.socialIcon {
+  line-height: 1;
+}
+
+/* ════ COLONNES ════ */
+.col {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  min-width: 0; /* évite débordement */
+}
+
+.colTitle {
+  font-size: 0.7rem;
+  color: #fff;
+  margin-bottom: 0.25rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.colLinks {
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+}
+
+.colLinks a {
+  font-size: 0.875rem;
+  color: rgba(255, 255, 255, 0.45);
+  transition: color 0.2s ease;
+  /* Évite que le texte déborde */
+  white-space: normal;
+  word-break: break-word;
+}
+.colLinks a:hover {
+  color: #f9ca22;
+}
+
+/* ════ BAS DE PAGE ════ */
+.bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  padding: 1.5rem 0;
+}
+.bottom .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+.bottom p {
+  font-size: 0.78rem;
+  color: rgba(255, 255, 255, 0.3);
+}
+.verse {
+  font-style: italic;
+  color: rgba(249, 202, 34, 0.7) !important;
+}
+
+/* ════════════════════════════════════════
+   RESPONSIVE — TABLETTE (≤ 1024px)
+════════════════════════════════════════ */
+@media (max-width: 1024px) {
+  .grid {
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 2rem;
+    padding: 3rem 0 2.5rem;
+  }
+  /* La colonne brand prend toute la largeur */
+  .brand {
+    grid-column: 1 / -1;
+    flex-direction: row;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 2rem;
+  }
+
+  .brand img {
+    height: 40px;
+  }
+  .tagline {
+    max-width: 100%;
+    flex: 1;
+    min-width: 200px;
+  }
+}
+
+/* ════════════════════════════════════════
+   RESPONSIVE — MOBILE LARGE (≤ 768px)
+════════════════════════════════════════ */
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.75rem;
+    padding: 2.5rem 0 2rem;
+  }
+  .brand {
+    grid-column: 1 / -1;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .brand img {
+    height: 38px;
+  }
+}
+
+/* ════════════════════════════════════════
+   RESPONSIVE — MOBILE (≤ 480px)
+════════════════════════════════════════ */
+@media (max-width: 480px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding: 2rem 0 1.75rem;
+  }
+  .brand {
+    gap: 0.875rem;
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  }
+
+  .brand img {
+    height: 34px; /* légèrement réduit mais proportions ok */
+  }
+  .bottom .container {
+    flex-direction: column;
+    text-align: center;
+    gap: 0.5rem;
+  }
+  .bottom p {
+    font-size: 0.72rem;
+  }
+}
+
+/* ════════════════════════════════════════
+   RESPONSIVE — TRÈS PETIT (≤ 360px)
+════════════════════════════════════════ */
+@media (max-width: 360px) {
+  .brand img {
+    height: 30px;
+    max-width: 180px;
+  }
+  .colTitle {
+    font-size: 0.65rem;
+  }
+  .colLinks a {
+    font-size: 0.8rem;
+  }
+}

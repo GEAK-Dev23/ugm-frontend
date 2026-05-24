@@ -1,0 +1,76 @@
+:root {
+  /* ── Palette UGM Premium ── */
+  --flame: #f83700;
+  --flame-light: #ff6240;
+  --flame-glow: rgba(248, 55, 0, 0.12);
+  --gold: #f9ca22;
+  --gold-light: #fdd84e;
+  --navy: #06153e;
+  --navy-mid: #0d2260;
+  --ink: #0e0e0e;
+  --ink-soft: #1a1a1a;
+  --stone: #5a5a6a;
+  --mist: #9898aa;
+  --pearl: #f4f3f0;
+  --cream: #faf9f6;
+  --white: #ffffff;
+  --line: rgba(14, 14, 14, 0.08);
+  --line-strong: rgba(14, 14, 14, 0.15);
+
+  /* ── Typographie ── */
+  --font-display: "Playfair Display", "Georgia", serif;
+  --font-ui: "DM Sans", "Helvetica Neue", sans-serif;
+  --font-mono: "DM Mono", "Courier New", monospace;
+
+  /* ── Échelle type ── */
+  --t-xs: 0.6875rem;
+  --t-sm: 0.8125rem;
+  --t-base: 1rem;
+  --t-md: 1.125rem;
+  --t-lg: 1.375rem;
+  --t-xl: 1.75rem;
+  --t-2xl: 2.25rem;
+  --t-3xl: 3rem;
+  --t-4xl: 4rem;
+  --t-5xl: 5.5rem;
+  --t-6xl: 7.5rem;
+
+  /* ── Espacements ── */
+  --s1: 0.25rem;
+  --s2: 0.5rem;
+  --s3: 0.75rem;
+  --s4: 1rem;
+  --s5: 1.25rem;
+  --s6: 1.5rem;
+  --s8: 2rem;
+  --s10: 2.5rem;
+  --s12: 3rem;
+  --s16: 4rem;
+  --s20: 5rem;
+  --s24: 6rem;
+  --s32: 8rem;
+
+  /* ── Géométrie ── */
+  --r-sm: 3px;
+  --r-md: 8px;
+  --r-lg: 16px;
+  --r-xl: 28px;
+  --r-full: 9999px;
+
+  /* ── Ombres premium ── */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 20px 60px rgba(0, 0, 0, 0.1);
+  --shadow-xl: 0 40px 100px rgba(0, 0, 0, 0.14);
+  --shadow-flame: 0 8px 40px rgba(248, 55, 0, 0.3);
+
+  /* ── Layout ── */
+  --max-w: 1280px;
+  --nav-h: 72px;
+
+  /* ── Easing premium ── */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
